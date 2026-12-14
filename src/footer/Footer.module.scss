@@ -2,56 +2,44 @@
 @import "../common/styles/sass/mixins";
 
 .footerBlock {
-  min-height: 30vh;
+  padding: 60px 0 30px;
   background-color: $bgSecondColor;
 
-  .footer {
+  .socialNetworks {
+    margin-bottom: 30px;
     display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px 45px;
 
-    .socialNetworks {
-      margin: 20px;
-
-      display: flex;
-      justify-content: space-between;
-      min-width: 30px;
-      flex-wrap: wrap;
-      @media screen and (max-width: 430px) {
-        display: flex;
-        justify-content: space-between;
-        flex-direction: column;
-
-      }
-
-      .SN {
-
-        font-size: 20px;
-        min-width: 150px;
-        min-height: 50px;
-
-        :hover {
-         font-size: 23px;
-          color:$textColor;
-          transition: 0.9s;
-        }
-
-        a {
-          @include text($textFontFamily, 20px, 1.8);
-          color: $primaryColor;
-          text-decoration: none;
-        }
-
-      }
+    @media screen and (max-width: $breakpointSm) {
+      display: grid;
+      grid-template-columns: repeat(2, auto);
+      gap: 15px 35px;
     }
 
-    h3 {
-      @include text($textFontFamily, 12px, 1.8);
+    .SN a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      @include text($textFontFamily, 20px, 1.8);
+      color: $primaryColor;
+      text-decoration: none;
+      transition: color 0.3s;
+
+      &:hover {
+        color: $textColor;
+      }
+
+      @media screen and (max-width: $breakpointSm) {
+        font-size: 17px;
+      }
     }
   }
+
+  h3 {
+    @include text($textFontFamily, 12px, 1.8);
+    font-weight: 400;
+    text-align: center;
+  }
 }
-
-
-
-
-

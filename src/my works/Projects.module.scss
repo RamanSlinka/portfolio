@@ -1,27 +1,25 @@
 @import "../common/styles/sass/variables";
+@import "../common/styles/sass/mixins";
 
 .projectsBlock {
-  min-height: 80vh;
+  @include section;
   background-color: $bgColor;
 
-  .projectsContainer {
-    flex-direction: column;
-    justify-content: flex-start;
-    flex-wrap: nowrap;
+  .projects {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px;
 
-    .projects {
-      width: 100%;
+    @media screen and (max-width: $breakpointLg) {
+      grid-template-columns: minmax(0, 560px);
+      justify-content: center;
+      gap: 30px;
+    }
+
+    // react-reveal wrapper
+    > div {
       display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      margin-top: 30px;
-      @media screen and (max-width: 1129px) {
-        justify-content: center;
-      }
     }
   }
 }
-
-
-
-

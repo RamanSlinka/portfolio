@@ -1,50 +1,47 @@
 @import "../common/styles/sass/variables";
 
-
-
 .nav {
-  width: 300px;
+  width: 100%;
+  max-width: $containerMaxWidth;
+  padding: 0 $containerPadding;
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
   white-space: nowrap;
-  margin-right: 220px;
-  @media screen and (max-width: 520px) {
-    margin-right: 100px;
-    justify-content: center;
+
+  @media screen and (max-width: $breakpointSm) {
+    justify-content: space-between;
+    gap: 0;
+    padding: 0 10px;
   }
-  @media screen and (max-width: 485px) {
-    margin-right: 70px;
-    justify-content: center;
-  }@media screen and (max-width: 390px) {
-    margin-right: 40px;
-    justify-content: center;
-  }
+
   a {
-    padding: 20px;
+    padding: 10px 14px;
     font-family: $titleFontFamily;
-    font-size: 25px;
+    font-size: 22px;
     font-weight: 400;
     color: $textColor;
     cursor: pointer;
-    @media screen and (max-width: 890px) {
-      font-size: 23px;
-      padding: 15px;
-    } @media screen and (max-width: 450px) {
+    transition: color 0.2s;
+
+    @media screen and (max-width: $breakpointMd) {
       font-size: 20px;
-      padding: 5px;
-    }@media screen and (max-width: 390px) {
+      padding: 10px;
+    }
+    @media screen and (max-width: $breakpointSm) {
       font-size: 17px;
-      padding: 5px;
+      padding: 10px 4px;
     }
 
     &:hover {
       text-decoration: none;
-      color: $primaryColor
+      color: $primaryColor;
     }
   }
 
   .active {
-    color: $primaryColor
+    color: $primaryColor;
   }
 }

@@ -1,34 +1,110 @@
 @import "./../common/styles/sass/variables";
 
-.mainContainer {
+.mainBlock {
+  position: relative;
+  min-height: 100vh;
+  padding: $headerHeight + 40px 0 60px;
+  display: flex;
+  align-items: center;
+  background-color: $bgColor;
 
-  height: 100%;
-  width: 80%;
+  @media (max-width: $breakpointLg) {
+    padding: $headerHeight + 30px 0 50px;
+  }
+}
+
+.mainContainer {
+  width: 100%;
+  max-width: $containerMaxWidth;
+  padding: 0 $containerPadding;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  flex-wrap: wrap;
+  gap: 40px;
 
-  @media screen and (max-width: 1191px) {
-    max-width: 100%;
+  @media screen and (max-width: $breakpointLg) {
+    flex-direction: column;
     justify-content: center;
-    margin: 0 auto;
-    transition: 0.9s;
+    gap: 70px;
+  }
+
+  > :global(.Tilt) {
+    flex-shrink: 0;
+  }
+}
+
+.text {
+  flex: 1 1 auto;
+  max-width: 600px;
+  color: $textColor;
+  font-family: $titleFontFamily;
+
+  @media (max-width: $breakpointLg) {
+    text-align: center;
+  }
+
+  .greeting {
+    font-size: 20px;
+  }
+
+  h1 {
+    font-size: 50px;
+    padding: 10px 0;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: 5px;
+    margin: 0;
+
+    @media (max-width: $breakpointLg) {
+      font-size: 42px;
+    }
+    @media (max-width: $breakpointSm) {
+      font-size: 32px;
+      letter-spacing: 3px;
+    }
+
+    span {
+      font-family: $titleFontFamily;
+      letter-spacing: inherit;
+      position: relative;
+      z-index: 0;
+      display: inline-block;
+
+      &:before {
+        content: '';
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 0.3em;
+        background-color: $primaryColor;
+        bottom: 0.1em;
+        z-index: -1;
+      }
+    }
+  }
+
+  .subtitle {
+    font-size: 35px;
+    min-height: 1.3em;
+    @media (max-width: $breakpointSm) {
+      font-size: 24px;
+    }
   }
 }
 
 .photo {
-  min-width: 390px;
+  width: 390px;
   height: 470px;
   background-size: cover;
-  justify-content: center;
+  background-position: center;
   position: relative;
-  @media screen and (max-width: 683px) {
-    min-width:270px;
-    height: 350px;
-    margin: 0 auto;
+
+  @media screen and (max-width: $breakpointSm) {
+    width: 260px;
+    height: 320px;
   }
+
   &:before {
     content: '';
     position: absolute;
@@ -38,79 +114,13 @@
     left: 15px;
     top: -25px;
     z-index: -1;
-  }
 
-}
-
-
-
-
-.mainBlock {
-  height: 100vh;
-  background-color: $bgColor;
-
-  .text {
-    display: block;
-    width: 550px;
-    height: 156px;
-    color: $textColor;
-    font-family: $titleFontFamily;
-    @media (max-width: 1191px) {
-      margin-top: 60px;
-
-    }
-    @media (max-width: 450px) {
-      margin-top: 20px;
-    }
-
-    .greeting {
-      font-size: 20px;
-    }
-
-    h1 {
-      font-size: 50px;
-      padding: 10px 0 10px;
-      font-weight: 600;
-      line-height: 1.2;
-      letter-spacing: 5px;
-      margin: 0;
-      @media (max-width: 1191px) {
-        font-size: 40px;
-
-      }
-
-      span {
-        font-family: $titleFontFamily, 55px, 1.2, 700;
-        letter-spacing: 5px;
-        position: relative;
-        z-index: 0;
-        display: inline-block;
-        @media screen and (max-width: 890px) {
-          font-family: $titleFontFamily, 30px, 1.2, 700;
-        }@media (max-width: 450px) {
-          font-family: $titleFontFamily, 30px, 1.2, 700;
-        }
-
-        &:before {
-          content: '';
-          position: absolute;
-          width: 114%;
-          height: 15px;
-          background-color: $primaryColor;
-          bottom: 0;
-          z-index: -1;
-        }
-      }
-    }
-
-    p {
-      font-size: 35px;
-      @media (max-width: 450px) {
-       font-size: 25px;
-      }
+    @media screen and (max-width: $breakpointSm) {
+      left: 10px;
+      top: -18px;
+      border-width: 4px;
     }
   }
-
 }
 
 .particles {
@@ -122,8 +132,7 @@
   opacity: 0.3;
 }
 
-
-
-
-
-
+// react-reveal wraps the content in its own <div>, let it take the full width
+.mainBlock > :not(.particles) {
+  width: 100%;
+}

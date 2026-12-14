@@ -1,65 +1,80 @@
 @import "../common/styles/sass/variables";
+@import "../common/styles/sass/mixins";
 
 .contactsBlock {
-  height: 50vh;
+  @include section;
   background-color: $bgColor;
 
-  .contacts {
+  // react-reveal wrapper
+  .contacts > div:last-child {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .form {
     display: flex;
     flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 560px;
 
-    .form {
-      display: flex;
-      flex-direction: column;
-      width: 50%;
-      height: 70%;
-      @media (max-width: 800px) {
-        width: 400px;
-      }
-      @media (max-width: 445px) {
-        width: 250px;
-      }
+    .input,
+    textarea {
+      width: 100%;
+      background-color: $bgSecondColor;
+      font-family: $textFontFamily;
+      font-size: 15px;
+      color: #d0d0d0;
+      border: 1px solid #555;
+      outline: none;
+      transition: border-color 0.2s;
 
-      .input {
-        margin-bottom: 10px;
-        height: 25px;
-        background-color: $bgSecondColor;
-        font-family: $textFontFamily;
-        border: 0.5px solid gray;
-        color: gray;
-        outline: none;
-        padding-left: 5px;
-
-        &:focus {
-          border: none;
-        }
+      &::placeholder {
+        color: #8a8a8a;
       }
 
-      textarea {
-        height: 90px;
-        padding-left: 5px;
-        background-color: $bgSecondColor;
-        font-family: $textFontFamily;
-        border: 0.5px solid gray;
-        color: gray;
-        outline: none;
-
-        &:focus {
-          border: none;
-        }
+      &:focus {
+        border-color: $primaryColor;
       }
+    }
 
+    .input {
+      height: 44px;
+      padding: 0 14px;
+    }
+
+    textarea {
+      min-height: 130px;
+      padding: 12px 14px;
+      resize: vertical;
+    }
+
+    .button {
+      align-self: center;
+      margin-top: 8px;
     }
   }
 }
-.sendMessage{
-  color: #02af02;
+
+.error {
+  margin-top: -6px;
+  color: #ff5a5a;
   font-family: $textFontFamily;
-  font-size: 20px;
-  font-weight: 300;
+  font-size: 13px;
 }
 
+.status {
+  min-height: 0;
+  text-align: center;
+  font-family: $textFontFamily;
+  font-size: 16px;
+}
 
+.sendMessage {
+  color: #02af02;
+}
 
-
-
+.errorMessage {
+  color: #ff5a5a;
+}

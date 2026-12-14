@@ -52,7 +52,6 @@ function Projects() {
     const linkSMP = "https://RamanSlinka.github.io/posts-app";
     const viewCodeSMP = "https://github.com/RamanSlinka/posts-app";
 
-    const linkCloudDisk = "https://mern-cloud-disk-client.herokuapp.com/";
     const viewCodeCloudDisk = "https://github.com/RamanSlinka/mern-cloud-disk";
 
     const linkWebSite = "https://RamanSlinka.github.io/radaway_presentation_app";
@@ -111,7 +110,6 @@ function Projects() {
 
 
                     <Project
-                        link={linkCloudDisk}
                         style={cloudDisk}
                         title={'Cloud Disk'}
                         description={'This is a web application where you can upload and store your files. First create an account and register. Files can be sorted,' +

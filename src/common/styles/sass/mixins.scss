@@ -7,3 +7,9 @@
   color: $textColor;
 }
 
+@mixin section {
+  padding: $sectionPadding 0;
+  @media (max-width: $breakpointMd) {
+    padding: $sectionPaddingMobile 0;
+  }
+}

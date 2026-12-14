@@ -1,6 +1,5 @@
 import React from 'react'
 import s from './Main.module.scss'
-import styleContainer from '../common/styles/Container.module.scss'
 import myPhotoImage from './../assets/image/myPhoto.jpg'
 import Fade from 'react-reveal/Fade';
 import ReactTypingEffect from 'react-typing-effect';
@@ -101,11 +100,11 @@ function Main() {
                             I am &nbsp;
                             <span className={s.nameFamily}>   Raman </span> <span className={s.nameFamily}> Slinka</span>
                         </h1>
-                        <p>
+                        <div className={s.subtitle}>
                             <ReactTypingEffect
                                 text={["Frontend Developer"]}
                             />
-                        </p>
+                        </div>
                     </div>
 
                     <Tilt className="Tilt" options={{max: 25}} >

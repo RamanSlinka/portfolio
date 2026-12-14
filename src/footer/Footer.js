@@ -12,23 +12,23 @@ function Footer() {
                 <Title text={'Raman Slinka'}/>
                 <div className={s.socialNetworks}>
                     <div className={s.SN}>
-                        <a href="https://t.me/RamanSlinka" target="blank">
+                        <a href="https://t.me/RamanSlinka" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faTelegram}/>
                             telegram
                         </a>
                         </div>
                     <div className={s.SN}>
-                        <a href="https://github.com/RamanSlinka" target="blank">
+                        <a href="https://github.com/RamanSlinka" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faGithub}/>
                         gitHub
                         </a></div>
                     <div className={s.SN}>
-                        <a href="https://www.linkedin.com/in/raman-slinka" target="blank">
+                        <a href="https://www.linkedin.com/in/raman-slinka" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faLinkedin}/>
                         linkedIn
                         </a></div>
                     <div className={s.SN}>
-                        <a href="https://www.instagram.com/raman_slinka/" target="blank">
+                        <a href="https://www.instagram.com/raman_slinka/" target="_blank" rel="noopener noreferrer">
                         <FontAwesomeIcon icon={faInstagram}/>
                             instagram
                         </a></div>
