@@ -1,5 +1,5 @@
-@import "../common/styles/sass/variables";
-@import "../common/styles/sass/mixins";
+@use "../common/styles/sass/variables" as *;
+@use "../common/styles/sass/mixins" as *;
 
 .skillsBlock {
   @include section;
@@ -26,7 +26,7 @@
       --columns: 1;
     }
 
-    // react-reveal wrapper around each skill
+    // Reveal wrapper around each skill
     > div {
       flex: 0 0 calc((100% - (var(--columns) - 1) * var(--column-gap)) / var(--columns));
       display: flex;

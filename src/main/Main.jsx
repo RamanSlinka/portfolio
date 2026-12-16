@@ -1,10 +1,11 @@
 import React from 'react'
 import s from './Main.module.scss'
 import myPhotoImage from './../assets/image/myPhoto.jpg'
-import Fade from 'react-reveal/Fade';
-import ReactTypingEffect from 'react-typing-effect';
-import Tilt from 'react-tilt';
-import Particles from "react-tsparticles";
+import Reveal from '../common/Components/Reveal/Reveal';
+import TypingEffect from '../common/Components/TypingEffect/TypingEffect';
+import Tilt from '../common/Components/Tilt/Tilt';
+import {Particles, ParticlesProvider} from '@tsparticles/react';
+import {loadSlim} from '@tsparticles/slim';
 
 
 
@@ -21,7 +22,9 @@ const particlesOptions = {
                 enable: true,
                 mode: "repulse",
             },
-            resize: true,
+            resize: {
+                enable: true,
+            },
         },
         modes: {
             bubble: {
@@ -40,8 +43,13 @@ const particlesOptions = {
         },
     },
     particles: {
-        color: {
-            value: "#0334f6",
+        paint: {
+            color: {
+                value: "#0334f6",
+            },
+            fill: {
+                enable: true,
+            },
         },
         links: {
             color: "#ffffff",
@@ -56,7 +64,7 @@ const particlesOptions = {
         move: {
             direction: "none",
             enable: true,
-            outMode: "bounce",
+            outModes: "bounce",
             random: false,
             speed: 1,
             straight: false,
@@ -64,7 +72,8 @@ const particlesOptions = {
         number: {
             density: {
                 enable: true,
-                value_area: 800,
+                width: 1000,
+                height: 800,
             },
             value: 80,
         },
@@ -75,8 +84,7 @@ const particlesOptions = {
             type: "circle",
         },
         size: {
-            random: true,
-            value: 5,
+            value: {min: 1, max: 5},
         },
     },
     detectRetina: true,
@@ -89,10 +97,11 @@ function Main() {
     };
     return (
         <div id='main' className={s.mainBlock}>
-            <Particles params={particlesOptions} className={s.particles}
-            />
+            <ParticlesProvider init={loadSlim}>
+                <Particles options={particlesOptions} className={s.particles}/>
+            </ParticlesProvider>
 
-            <Fade top>
+            <Reveal effect="fadeTop">
                 <div className={s.mainContainer}>
                     <div className={s.text}>
                         <span className={s.greeting}>Hi There</span>
@@ -101,17 +110,15 @@ function Main() {
                             <span className={s.nameFamily}>   Raman </span> <span className={s.nameFamily}> Slinka</span>
                         </h1>
                         <div className={s.subtitle}>
-                            <ReactTypingEffect
-                                text={["Frontend Developer"]}
-                            />
+                            <TypingEffect text="Frontend Developer"/>
                         </div>
                     </div>
 
-                    <Tilt className="Tilt" options={{max: 25}} >
+                    <Tilt className="Tilt" max={25}>
                         <div className={s.photo} style={myPhoto} />
                    </Tilt>
                 </div>
-            </Fade>
+            </Reveal>
         </div>
     );
 }

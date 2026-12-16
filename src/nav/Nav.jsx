@@ -1,8 +1,10 @@
-import React from 'react'
+import React, {useEffect} from 'react'
 import s from './Nav.module.scss'
-import { Link } from "react-scroll";
+import {Link, scrollSpy} from "react-scroll";
 
 function Nav() {
+    useEffect(() => scrollSpy.update(), []);
+
     return (
         <div className={s.nav}>
 

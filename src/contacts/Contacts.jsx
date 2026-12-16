@@ -2,9 +2,9 @@ import React, {useEffect, useRef, useState} from 'react';
 import s from './Contacts.module.scss';
 import styleContainer from '../common/styles/Container.module.scss';
 import Title from "../common/Components/Title/Title";
-import emailjs from 'emailjs-com';
+import emailjs from '@emailjs/browser';
 import {useFormik} from "formik";
-import Zoom from "react-reveal/Zoom";
+import Reveal from "../common/Components/Reveal/Reveal";
 
 const SUCCESS_MESSAGE_MS = 6000;
 const ERROR_MESSAGE_MS = 10000;
@@ -75,7 +75,7 @@ function Contacts() {
         <div id='contact' className={s.contactsBlock}>
             <div className={`${styleContainer.container} ${s.contacts}`}>
                 <Title text={'Contact'}/>
-                <Zoom clear>
+                <Reveal>
                     <form onSubmit={formik.handleSubmit} className={s.form} noValidate>
                         <input type="text" className={s.input}
                                placeholder={'Name'}
@@ -107,7 +107,7 @@ function Contacts() {
                         </span>
                         </button>
                     </form>
-                </Zoom>
+                </Reveal>
             </div>
         </div>
     )

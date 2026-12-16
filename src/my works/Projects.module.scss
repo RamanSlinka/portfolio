@@ -1,5 +1,5 @@
-@import "../common/styles/sass/variables";
-@import "../common/styles/sass/mixins";
+@use "../common/styles/sass/variables" as *;
+@use "../common/styles/sass/mixins" as *;
 
 .projectsBlock {
   @include section;
@@ -17,7 +17,7 @@
       gap: 30px;
     }
 
-    // react-reveal wrapper
+    // Reveal wrapper
     > div {
       display: flex;
     }

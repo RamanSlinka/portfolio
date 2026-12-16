@@ -1,11 +1,11 @@
-@import "../common/styles/sass/variables";
-@import "../common/styles/sass/mixins";
+@use "../common/styles/sass/variables" as *;
+@use "../common/styles/sass/mixins" as *;
 
 .contactsBlock {
   @include section;
   background-color: $bgColor;
 
-  // react-reveal wrapper
+  // Reveal wrapper
   .contacts > div:last-child {
     width: 100%;
     display: flex;

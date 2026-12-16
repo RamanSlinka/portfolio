@@ -7,7 +7,7 @@ import {
     SiTypescript,
     SiRedux,
     SiHtml5,
-    SiCss3,
+    SiCss,
     SiJavascript,
     SiReact,
     SiJest,
@@ -15,7 +15,7 @@ import {
 } from 'react-icons/si';
 import {DiSass} from 'react-icons/di';
 import {FaGit, FaNetworkWired} from 'react-icons/fa';
-import Zoom from "react-reveal/Zoom";
+import Reveal from "../common/Components/Reveal/Reveal";
 import {GrNode} from "react-icons/gr";
 import {RiTeamLine} from "react-icons/ri";
 
@@ -26,98 +26,98 @@ function Skills() {
                 <Title text={'Skills'}/>
 
                 <div className={s.skills}>
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiJavascript/>}
                             title={'Java Script'}
                             description={'ES6 , Conditions, Loops and iteration, Grammar and types, Functions, Using promises, Arrays, Expressions and operators, Objects, Regular expressions, etc....'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiAngular/>}
                             title={'Angular'}
                             description={'SPA, Components, Module, Service, Pipes, Data binding, Forms, Routing, ' +
                                 'Change detection, Dependency Injection,REST API + HTTP,  etc...'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiReactivex/>}
                             title={'RxJs'}
                             description={' Observable, Observers, Subjects, Operators, types of unsubscriptions, cold/hot observable,  etc...'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiReact/>}
                             title={'React'}
                             description={'SPA, Props, Route, UI, BLL, State, VirtualDOM, FLUX, REST API, Pure function, Hooks, UseEffect, High Order Component (hoc), Life cycle methods, ComponentDidMount, etc...'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiRedux/>}
                             title={'Redux'}
                             description={' Connect, Reducer, Action creator, Dispatch, Redux-ducks, MapStateToProps, Redux-form,  DAL,  mapDispatchToProps, etc...'}
                         />
-                    </Zoom>
+                    </Reveal>
 
 
 
 
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<FaNetworkWired/>}
                             title={'REST API'}
                             description={'Context API, Axios.create,'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiTypescript/>}
                             title={'Type Script'}
                             description={'Basic Types, Classes, Advanced Types, Declaration Merging, Decorators, Enums, Functions, Interfaces, JSX, Mixins,Modules, Namespaces, Symbols, etc...'}
                         />
-                    </Zoom>
-                    {/*<Zoom clear>*/}
+                    </Reveal>
+                    {/*<Reveal>*/}
                     {/*    <Skill*/}
                     {/*        icon={<SiNextdotjs/>}*/}
                     {/*        title={'Next JS'}*/}
                     {/*        description={'Pages & Routes,Dynamic Routes, Layout & Components, Pages Navigation & Redirecting, Styles, Images & Metadata, Fetching Data, SSR & SSG, API Creation, etc...'}*/}
                     {/*    />*/}
-                    {/*</Zoom>*/}
-                    <Zoom clear>
+                    {/*</Reveal>*/}
+                    <Reveal>
                         <Skill
                             icon={<GrNode/>}
                             title={'Node JS (basic)'}
                             description={'Create API, CRUD operations(GET, PUT, UPDATE, DELETE), MongoDB,NPM & Packages, Base Routing, Buffer & Streams, Event Module,Global Objects, File System etc...'}
                         />
-                    </Zoom>
-                    <Zoom clear>
+                    </Reveal>
+                    <Reveal>
                         <Skill
                             icon={<FaGit/>}
                             title={'Git'}
                             description={'Distributed version control system that allows you to create repositories to manage collaborative development and, if necessary, revert to earlier versions of the application.'}
                         />
-                    </Zoom>
-                    <Zoom clear>
+                    </Reveal>
+                    <Reveal>
                         <Skill
                             icon={<SiJest/>}
                             title={'JEST'}
                             description={'Using for testing reducers in SPA. Jasmine.'}
                         />
 
-                    </Zoom>
+                    </Reveal>
 
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<RiTeamLine/>}
                             title={'Teamwork'}
@@ -125,36 +125,36 @@ function Skills() {
                                 ' Planning, discussion, decision making. Team meetings.\n' +
                             'Review code. Working with GIT. GitLab.'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiHtml5/>}
                             title={'HTML'}
                             description={'IDE (WebStorm, VSCode), Adaptive layout, Semantic HTML, Browsers, DevTools, Responsive layout, SVG, Media (Audio, Video, Maps), Fonts, Forms, etc...'}
                         />
-                    </Zoom>
-                    <Zoom clear>
+                    </Reveal>
+                    <Reveal>
                         <Skill
-                            icon={<SiCss3/>}
+                            icon={<SiCss/>}
                             title={'CSS'}
                             description={'Angular Material. Selectors, Animation, FlexBox and Grid, Bootstrap, CanIUse, Table layout, WebPack, Media queries, Gulp, Mobile layout, etc...'}
                         />
-                    </Zoom>
+                    </Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<DiSass/>}
                             title={'SCSS'}
                             description={' Css preprocessors (Sass, Less)'}
-                        /></Zoom>
+                        /></Reveal>
 
-                    <Zoom clear>
+                    <Reveal>
                         <Skill
                             icon={<SiJirasoftware />}
                             title={'Jira'}
                             description={'Jira. Working in team-based, Agile environment to accomplish objectives by deadlines'}
-                        /></Zoom>
+                        /></Reveal>
 
 
                 </div>

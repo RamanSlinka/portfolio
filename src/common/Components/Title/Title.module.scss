@@ -1,4 +1,4 @@
-@import "./../../styles/sass/variables";
+@use "./../../styles/sass/variables" as *;
 
 .title {
     position: relative;
