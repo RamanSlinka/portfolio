@@ -1,4 +1,4 @@
-@import './variables';
+@use './variables' as *;
 
 @mixin text($fontFamily, $fontSize, $lineHeight) {
   font-family: $fontFamily;

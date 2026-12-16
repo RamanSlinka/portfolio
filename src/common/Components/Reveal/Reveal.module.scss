@@ -1,0 +1,38 @@
+.reveal {
+  // keeps children with a negative z-index above the section background
+  isolation: isolate;
+  position: relative;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+.zoom {
+  animation: zoomIn 1s backwards;
+}
+
+.fadeTop {
+  animation: fadeInTop 1s backwards;
+}
+
+@keyframes zoomIn {
+  from {
+    opacity: 0;
+    transform: scale3d(0.1, 0.1, 0.1);
+  }
+}
+
+@keyframes fadeInTop {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -100%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zoom,
+  .fadeTop {
+    animation: none;
+  }
+}

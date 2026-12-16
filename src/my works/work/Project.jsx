@@ -1,13 +1,13 @@
 import React from 'react'
 import s from './Project.module.scss'
 import styleContainer from "../../common/styles/Container.module.scss";
-import Zoom from "react-reveal/Zoom";
+import Reveal from "../../common/Components/Reveal/Reveal";
 
 
 function Project(props) {
 
     return (
-        <Zoom clear>
+        <Reveal>
             <div className={s.project}>
                 <div className={s.imageContainer} style={props.style}>
                     {props.link &&
@@ -19,7 +19,7 @@ function Project(props) {
                 <div className={s.projectInfo}>
                     <h3 className={s.projectTitle}>{props.title}</h3>
                     <span className={s.description}>{props.description}
-                        <br/>>  <a href={props.viewCode}
+                        <br/>{'>'}  <a href={props.viewCode}
                                    target="_blank"
                                    rel="noopener noreferrer"
                         >YOU CAN SEE CODE ON GITHUB</a>
@@ -27,7 +27,7 @@ function Project(props) {
 
                 </div>
             </div>
-        </Zoom>
+        </Reveal>
     )
 }
 

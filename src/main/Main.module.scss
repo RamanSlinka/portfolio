@@ -1,4 +1,4 @@
-@import "./../common/styles/sass/variables";
+@use "./../common/styles/sass/variables" as *;
 
 .mainBlock {
   position: relative;
@@ -132,7 +132,7 @@
   opacity: 0.3;
 }
 
-// react-reveal wraps the content in its own <div>, let it take the full width
+// Reveal wraps the content in its own <div>, let it take the full width
 .mainBlock > :not(.particles) {
   width: 100%;
 }

@@ -1,4 +1,4 @@
-@import "../common/styles/sass/variables";
+@use "../common/styles/sass/variables" as *;
 
 .header {
     width: 100%;
