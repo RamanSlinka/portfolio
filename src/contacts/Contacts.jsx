@@ -66,6 +66,7 @@ function Contacts() {
                 resetForm();
                 showStatus('success', SUCCESS_MESSAGE_MS);
             } catch (e) {
+                console.error('EmailJS send failed:', e?.status, e?.text ?? e);
                 showStatus('error', ERROR_MESSAGE_MS);
             }
         },
