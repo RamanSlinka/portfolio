@@ -3,7 +3,7 @@ import s from './DistantWork.module.scss'
 
 import styleContainer from "../common/styles/Container.module.scss";
 import Title from "../common/Components/Title/Title";
-import CV_new from "../assets/files/CV_Raman_S_Angular.pdf"
+import CV_new from "../assets/files/Raman-Slinka-Frontend-Developer-CV.pdf"
 import Svg_CV from "../assets/files/Raman Slinka .gif"
 
 function DistantWork() {
